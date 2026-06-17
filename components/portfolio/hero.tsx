@@ -136,7 +136,8 @@ export function Hero() {
               </Button>
             </a>
 
-            <a href="/Vignesh-Resume.pdf" download>
+            <a href="/Vignesh_S_Java_Developer_Resume.pdf" download>
+              {" "}
               <Button
                 size="lg"
                 variant="outline"
